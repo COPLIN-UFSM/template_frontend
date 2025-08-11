@@ -12,15 +12,9 @@ Descrição curta do repositório.
 
 ## Pré-requisitos
 
-Este repositório requer a última versão do [Python Anaconda](https://www.anaconda.com/download) para ser executado, 
-visto que usa o gerenciador de pacotes conda. O código executará em qualquer Sistema Operacional, mas foi desenvolvido
-originalmente para Windows 10 Pro (64 bits).
-
-No instalador, certifique-se de adicionar à variável PATH do sistema o caminho do Anaconda:
-
-![img.png](images/path_anaconda.png)
-
-As configurações da máquina que o repositório foi desenvolvido encontram-se na tabela abaixo:
+Descreva aqui brevemente os pré-requisitos necessários para executar o código-fonte. Descreva também
+a configuração mínima da máquina em que o código foi desenvolvido, e se alguma configuração em particular é essencial
+para sua execução (por exemplo, placa de vídeo dedicada):
 
 | Configuração        | Valor                    |
 |---------------------|--------------------------|
@@ -32,11 +26,10 @@ As configurações da máquina que o repositório foi desenvolvido encontram-se 
 
 ## Instalação
 
-Crie um novo ambiente virtual com os seguintes comandos (a partir da linha de comando):
+Descreva aqui as instruções para instalação das ferramentas para execução do código-fonte: 
 
 ```bash
-conda env create -f environment.yml
-conda activate myenv
+sudo apt-get install nano
 ```
 
 ## Instruções de Uso
@@ -45,8 +38,7 @@ Descreva aqui o passo-a-passo que outros usuários precisam realizar para conseg
 deste projeto:
 
 ```bash
-conda activate myenv
-python main.py
+echo "olá mundo!"
 ```
 
 ## Contato
